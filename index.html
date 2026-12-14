@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Laundry Services | Fresh & Clean</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Wash<span>Mate.</span></h2>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#contact">Contact Us</a></li>
+            </ul>
+
+            <span class="username">Welcome User!</span>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+            <h1>Revitalize Your Clothes
+                <span>With Expert Laundry Services!</span>
+            </h1>
+
+            <p>
+                We provide professional laundry services
+                with quality cleaning, affordable prices
+                and fast delivery.
+            </p>
+
+            <a href="#services" class="btn">
+                Book a Service Today
+            </a>
+        </div>
+
+        <div class="hero-image">
+            <img src="images/laundry.jpeg"
+                 alt="Laundry Washing Machine">
+        </div>
+
+    </section>
+
+    <!-- Achievements -->
+    <section class="achievements" id="about">
+
+        <h2>Our Achievements</h2>
+
+        <div class="achievement-box">
+            <h3>15+</h3>
+            <p>Laundry Services</p>
+        </div>
+
+        <div class="achievement-box">
+            <h3>240+</h3>
+            <p>Happy Customers</p>
+        </div>
+
+        <div class="achievement-box">
+            <h3>2+ Yrs</h3>
+            <p>Experience</p>
+        </div>
+
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+
+        <h2>Our Services</h2>
+
+        <p>Choose the best laundry service for your clothes.</p>
+
+        <div id="service-list" class="service-list">
+        </div>
+
+    </section>
+
+    <!-- Booking Section -->
+    <section class="booking" id="booking">
+
+        <h2>Book Your Laundry Service</h2>
+
+        <div class="booking-container">
+
+            <!-- Cart -->
+            <div class="cart-section">
+
+                <h3>Your Cart</h3>
+
+                <div id="cart-items">
+                    No items added yet.
+                </div>
+
+                <h3>
+                    Total Amount:
+                    <span id="total-amount">₹0</span>
+                </h3>
+
+                <p>
+                    Add items to your cart to book
+                    your laundry service.
+                </p>
+
+            </div>
+
+            <!-- Booking Form -->
+            <div class="booking-form">
+
+                <h3>Book Now</h3>
+
+                <form id="booking-form" onsubmit="bookNow(event)">
+
+                    <label>Full Name</label>
+
+                    <input type="text"
+                           id="customer-name"
+                           placeholder="Enter your name"
+                           required>
+
+                    <label>Email Address</label>
+
+                    <input type="email"
+                           id="customer-email"
+                           placeholder="Enter your email"
+                           required>
+
+                    <label>Phone Number</label>
+
+                    <input type="tel"
+                           id="customer-phone"
+                           placeholder="Enter phone number"
+                           required>
+
+                    <button type="submit" class="btn">
+                        Book Now
+                    </button>
+
+                </form>
+
+                <p id="booking-message"></p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Quality Section -->
+    <section class="quality">
+
+        <h2>Why Choose Our Laundry Services?</h2>
+
+        <div class="quality-container">
+
+            <div class="quality-card">
+                <h3>Premium Services</h3>
+                <p>Best quality cleaning for your clothes.</p>
+            </div>
+
+            <div class="quality-card">
+                <h3>Quick Support</h3>
+                <p>Fast and friendly customer support.</p>
+            </div>
+
+            <div class="quality-card">
+                <h3>Timely Delivery</h3>
+                <p>We deliver your clothes on time.</p>
+            </div>
+
+            <div class="quality-card">
+                <h3>Affordable Prices</h3>
+                <p>High quality services at reasonable prices.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+
+        <h2>Subscribe To Our Newsletter</h2>
+
+        <p>Get the latest updates and special offers.</p>
+
+        <form onsubmit="subscribeNewsletter(event)">
+
+            <input type="email"
+                   id="newsletter-email"
+                   placeholder="Enter your email"
+                   required>
+
+            <button type="submit" class="btn">
+                Subscribe
+            </button>
+
+        </form>
+
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+
+        <div class="footer-container">
+
+            <div>
+                <h2>WashMate.</h2>
+                <p>Your trusted laundry partner.</p>
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+                <p><a href="#home">Home</a></p>
+                <p><a href="#services">Services</a></p>
+                <p><a href="#about">About Us</a></p>
+            </div>
+
+            <div>
+                <h3>Contact Us</h3>
+                <p>Email: support@washmate.com</p>
+                <p>Phone: +91 9876543210</p>
+            </div>
+
+        </div>
+
+        <p class="copyright">
+            © 2026 WashMate. All Rights Reserved.
+        </p>
+
+    </footer>
+
+</body>
+</html>
